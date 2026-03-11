@@ -1,0 +1,1 @@
+<?php\nuse App\\Modules\\SEO\\SeoController;\n\n/** @var \\App\\Core\\Router $router */\n\n$router->get('/sitemap.xml', [SeoController::class, 'sitemap']);\n$router->get('/robots.txt', [SeoController::class, 'robots']);\n

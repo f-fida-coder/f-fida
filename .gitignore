@@ -1,0 +1,19 @@
+# Frontend dependencies
+/frontend/node_modules/
+/frontend/dist/
+
+# Backend vendor and cache
+/backend/vendor/
+/backend/storage/logs/*.log
+/backend/storage/uploads/images/*
+/backend/storage/uploads/documents/*
+!/backend/storage/uploads/**/.gitkeep
+
+# Environment files
+.env
+.env.local
+
+# IDE Configs
+.vscode/
+.idea/
+.DS_Store
